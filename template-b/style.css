@@ -1,1 +1,69 @@
 @charset "utf-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f4f4f2;
+    color: #333333;
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    line-height: 1.7;
+}
+
+a {
+    color: #333333;
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+.layout {
+    display: flex;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.sidebar {
+    width: 280px;
+    flex-shrink: 0;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    background: #31517d;
+    color: #ffffff;
+    padding: 40px 28px;
+}
+
+.sidebar__logo {
+    font-size: 36px;
+    font-weight: bold;
+    letter-spacing: 0.2em;
+}
+
+.sidebar__sub {
+    font-size: 13px;
+    letter-spacing: 0.15em;
+    opacity: 0.8;
+    margin-bottom: 40px;
+}
+
+.sidebar__box {
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 8px;
+    padding: 16px;
+}
+
+.sidebar__box__title {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.sidebar__box__text {
+    font-size: 13px;
+    line-height: 1.6;
+}

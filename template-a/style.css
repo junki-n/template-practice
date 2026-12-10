@@ -283,7 +283,7 @@ ul {
 .header__nav.is-open {
     display: block;
     position: absolute;
-    top: 64;
+    top: 64px;
     left: 0;
     right: 0;
     background: #ffffff;

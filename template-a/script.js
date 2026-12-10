@@ -2,6 +2,6 @@
 const buger = document.querySelector(".header__burger");
 const nav = document.querySelector(".header__nav");
 
-buger.addEventListener(click, () => {
+buger.addEventListener("click", () => {
   nav.classList.toggle("is-open");
 });

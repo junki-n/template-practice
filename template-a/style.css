@@ -186,7 +186,7 @@ ul {
 font-size: 16px;
 }
 
-.about_img {
+.about__img {
     flex: 1;
     height: 280px;
     background: #e3d9c8;
@@ -210,7 +210,7 @@ font-size: 16px;
 .info__table th {
     width: 200px;
     background: #f3ecdd;
-    color: #2e5e42;
+    color: #2e5e4e;
 }
 
 .footer {

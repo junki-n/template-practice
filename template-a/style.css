@@ -279,3 +279,19 @@ ul {
         width: 110px;
     }
 }
+
+.header__nav.is-open {
+    display: block;
+    position: absolute;
+    top: 64;
+    left: 0;
+    right: 0;
+    background: #ffffff;
+    border-bottom: 1px solid #e3d9c8;
+    padding: 16px 20px;
+}
+
+.header__nav.is-open .header__list {
+    flex-direction: column;
+    gap: 16px;
+}

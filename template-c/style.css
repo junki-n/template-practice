@@ -129,7 +129,7 @@ ul {
 
 @media (max-width: 768px) {
     .bento {
-        grid-template-columns: repeat(2 1fr);
+        grid-template-columns: repeat(2, 1fr);
     }
 
     .bento__tile--large {
@@ -137,7 +137,11 @@ ul {
         grid-row: span 1;
     }
 
-    .bento__list {
+    .bento__title {
+        font-size: 32px;
+    }
+
+    .header__list {
         gap: 16px;
         font-size: 14px;
     }

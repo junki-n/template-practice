@@ -94,3 +94,35 @@ ul {
 .bento__tile--accent .bento__head {
     color: #ffffff;
 }
+
+.news {
+    margin-top: 48px;
+}
+
+.news__title {
+    font-size: 24px;
+    color: #3b4a6b;
+    margin-bottom: 16px;
+}
+
+.news__item {
+    display: flex;
+    gap: 24px;
+    padding: 16px 0;
+    border-bottom: 1px solid #ddd6c9;
+}
+
+.news__date {
+    color: #3b4a6b;
+    font-weight: bold;
+}
+
+.footer {
+    border-top: 1px solid #ddd6c9;
+    padding: 24px 16px;
+    text-align: center;
+}
+
+.footer__copy {
+    font-size: 14px;
+}

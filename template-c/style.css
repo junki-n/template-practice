@@ -126,3 +126,24 @@ ul {
 .footer__copy {
     font-size: 14px;
 }
+
+@media (max-width: 768px) {
+    .bento {
+        grid-template-columns: repeat(2 1fr);
+    }
+
+    .bento__tile--large {
+        grid-column: span 2;
+        grid-row: span 1;
+    }
+
+    .bento__list {
+        gap: 16px;
+        font-size: 14px;
+    }
+
+    .news__item {
+        flex-direction: column;
+        gap: 4px;
+    }
+}
